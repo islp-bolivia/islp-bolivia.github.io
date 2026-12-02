@@ -12,7 +12,7 @@ Asegúrate de tener **listo** esto antes de llenar el formulario:
 - Nombre del tutor(a) o profesor(a)
 - Nombres de los 2 a 5 participantes del grupo
 - Correo electrónico y celular de contacto del equipo
-- Categoría a la que pertenecen (Laplace, Bernoulli, Poisson, Gauss)
+- Categoría a la que pertenecen (Cox, Bernoulli, Poisson, Gauss)
 - Una foto grupal (opcional)
 - El póster digital en español (formato JPG o PDF)
 - El póster digital en inglés (opcional)

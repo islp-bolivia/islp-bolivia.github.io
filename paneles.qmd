@@ -6,20 +6,18 @@ subtitle: "Conversaciones abiertas sobre datos y estadística en Bolivia"
 Los Paneles de Alfabetización Estadística (PAE) son una iniciativa conjunta entre
 ISLP Bolivia y la **Fundación Aru**: mesas de conversación donde especialistas,
 investigadores y sociedad civil discuten el rol de los datos en temas de coyuntura
-nacional. Llevamos 2 paneles realizados en 2025.
-
-<!--
-Revisa las fechas exactas y ajusta "Fecha por confirmar"; también puedes reemplazar
-los enlaces de Facebook por notas de prensa o grabaciones si las tienes.
--->
+nacional. Los paneles son virtuales, por Zoom y con transmisión en vivo por Facebook Live.
+Llevamos 2 paneles realizados en 2025.
 
 ## Paneles realizados
 
 ::: {.edicion-card}
 
-#### 2° Panel · Encuestas Electorales y Alfabetización Estadística
+#### 2° Panel · Educación Estadística
 
-Fecha por confirmar · 2025 · Con Fundación Aru
+Miércoles 26 de noviembre de 2025 · Virtual · Con Fundación Aru
+
+Cómo fortalecer el pensamiento crítico, la comprensión de datos y la toma de decisiones informadas desde la educación.
 
 Panelistas: Telma Ramos, Alejandro Herrera, Andrés Chirinos y Bladimir Morales. Moderador: Alvaro Chirino.
 
@@ -31,7 +29,9 @@ Panelistas: Telma Ramos, Alejandro Herrera, Andrés Chirinos y Bladimir Morales.
 
 #### 1° Panel · Encuestas Electorales y Alfabetización Estadística
 
-Fecha por confirmar · 2025 · Con Fundación Aru
+Martes 23 de septiembre de 2025 · Virtual · Con Fundación Aru
+
+El uso crítico y responsable de los datos de encuestas en el debate público.
 
 Panelistas: Omar Chocotea, Fernando Rivero, Laura Quenta y Sofía Vera. Moderador: Alvaro Chirino.
 

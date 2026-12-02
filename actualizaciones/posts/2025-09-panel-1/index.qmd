@@ -1,0 +1,21 @@
+---
+title: "1.er Panel de Alfabetización Estadística: encuestas electorales"
+description: "Junto a la Fundación Aru, reflexionamos sobre el uso crítico y responsable de los datos de encuestas en el debate público."
+date: 2025-09-23
+categories: [Paneles]
+image: imagen.jpg
+---
+
+El martes 23 de septiembre de 2025 realizamos, junto a la **Fundación Aru**, el **Primer Panel
+Virtual de Alfabetización Estadística**, sobre el tema **Encuestas electorales y alfabetización
+estadística**: un espacio de diálogo académico para reflexionar sobre el uso crítico y
+responsable de los datos que marcan el debate público.
+
+El panel se transmitió por Zoom y Facebook Live, con la participación de académicos nacionales e
+internacionales, representantes estudiantiles y especialistas en estadística.
+
+**Panelistas:** Omar Chocotea, Fernando Rivero, Laura Quenta y Sofía Vera.
+**Moderador:** Alvaro Chirino, coordinador nacional de ISLP Bolivia.
+
+[Ver publicación](https://www.facebook.com/share/p/1B5Sxb55MU/){.btn .btn-outline-terracota role="button"}
+[Todos los paneles](../../../paneles.qmd){.btn .btn-outline-terracota role="button"}
