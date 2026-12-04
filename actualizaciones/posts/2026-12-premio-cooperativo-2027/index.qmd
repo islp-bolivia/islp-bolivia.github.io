@@ -1,0 +1,35 @@
+---
+title: "Convocatoria internacional: Premio al Mejor Proyecto Cooperativo en Alfabetización Estadística 2027"
+description: "El ISLP–IASE premia con 800 € proyectos colaborativos que acercan la estadística a la ciudadanía. Postulaciones hasta el 30 de abril de 2027."
+date: 2026-12-04
+categories: [Convocatorias, Internacional]
+---
+
+El **Proyecto Internacional de Alfabetización Estadística (ISLP)**, de la Asociación Internacional
+de Educación Estadística (IASE), abrió la convocatoria al
+**Best Cooperative Project Award in Statistical Literacy 2027**.
+
+Este premio, que se entrega cada dos años, reconoce proyectos que mejoran la alfabetización
+estadística del público en general y que nacen de la **colaboración entre dos o más instituciones
+que normalmente no trabajan juntas**: oficinas nacionales de estadística, colegios, sociedades
+estadísticas, medios de comunicación o bibliotecas, entre otras.
+
+## Datos clave
+
+- **Premio:** 800 €.
+- **Plazo de postulación:** hasta el **30 de abril de 2027**.
+- **Cómo postular:** enviando por correo una descripción breve del proyecto a los contactos que
+  figuran en la convocatoria. No hay un formato obligatorio, pero la descripción debe permitir al
+  jurado valorar el proyecto.
+- **Criterios:** innovación e influencia, accesibilidad, valor educativo, carácter colaborativo,
+  atractivo, sostenibilidad y relevancia, alcance internacional y visibilidad.
+
+En la edición 2025 el premio fue para **StatBel Academy / Statbel Junior**, de Bélgica.
+
+## ¿Y en Bolivia?
+
+Si tu institución impulsa —o quiere impulsar— un proyecto conjunto para acercar los datos a la
+ciudadanía, esta es una gran oportunidad para darle visibilidad internacional. Desde ISLP Bolivia
+te animamos a postular.
+
+[Ver la convocatoria](https://iase-web.org/best-cooperative-project-award-statistical-literacy-2027){.btn .btn-terracota role="button" target="_blank" rel="noopener"}
