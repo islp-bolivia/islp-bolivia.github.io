@@ -1,9 +1,10 @@
 [
   {
-    "listing": "/index.html",
+    "listing": "/actualizaciones/index.html",
     "items": [
       "/actualizaciones/posts/2026-12-cinco-pasos-inscripcion/index.html",
       "/actualizaciones/posts/2026-12-premio-cooperativo-2027/index.html",
+      "/actualizaciones/posts/2026-12-videos-competencia/index.html",
       "/actualizaciones/posts/2026-11-competencia-2026-27/index.html",
       "/actualizaciones/posts/bienvenida-al-nuevo-sitio/index.html",
       "/actualizaciones/posts/2025-paneles-1-y-2/index.html",
@@ -16,10 +17,11 @@
     ]
   },
   {
-    "listing": "/actualizaciones/index.html",
+    "listing": "/index.html",
     "items": [
       "/actualizaciones/posts/2026-12-cinco-pasos-inscripcion/index.html",
       "/actualizaciones/posts/2026-12-premio-cooperativo-2027/index.html",
+      "/actualizaciones/posts/2026-12-videos-competencia/index.html",
       "/actualizaciones/posts/2026-11-competencia-2026-27/index.html",
       "/actualizaciones/posts/bienvenida-al-nuevo-sitio/index.html",
       "/actualizaciones/posts/2025-paneles-1-y-2/index.html",

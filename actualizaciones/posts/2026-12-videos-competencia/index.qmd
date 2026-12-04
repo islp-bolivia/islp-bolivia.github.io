@@ -1,0 +1,38 @@
+---
+title: "Videos: conoce la Competencia 2026–2027 y aprende a hacer tu póster"
+description: "Dos videos cortos: la convocatoria de la quinta Competencia Boliviana de Pósters Estadísticos y una guía en 5 pasos para elaborar tu póster."
+date: 2026-12-04
+categories: [Competencia, Videos]
+image: imagen.jpg
+---
+
+Preparamos dos videos cortos para que conozcas la **quinta Competencia Boliviana de Pósters
+Estadísticos** y te animes a participar. ¡Compártelos con tus compañeros y profesores!
+
+## La convocatoria
+
+Quiénes participan, las cuatro categorías, qué se gana y hasta cuándo puedes inscribirte.
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/convocatoria-2026-2027.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/convocatoria-2026-2027.mp4" type="video/mp4">
+</video>
+```
+
+## Cómo hacer tu póster en 5 pasos
+
+Desde la pregunta hasta el diseño final, más las reglas sobre el uso de inteligencia artificial
+y los criterios que evalúa el jurado.
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/como-hacer-tu-poster.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/como-hacer-tu-poster.mp4" type="video/mp4">
+</video>
+```
+
+**Tienes plazo hasta el 28 de febrero de 2027** para inscribir a tu equipo y enviar tu póster.
+
+[Inscríbete ahora](../../../inscripcion.qmd){.btn .btn-terracota role="button"}
+[Normas y guía completa](../../../competencia.qmd#bases-del-concurso){.btn .btn-outline-terracota role="button"}
