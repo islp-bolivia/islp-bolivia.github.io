@@ -1,0 +1,42 @@
+---
+title: "5 pasos para inscribir a tu equipo en la Competencia 2026–2027"
+description: "Aprovecha las vacaciones: forma tu equipo, elige tu categoría y envía tu póster antes del 28 de febrero de 2027."
+date: 2026-12-04
+categories: [Competencia, Convocatorias]
+image: imagen.jpg
+---
+
+Las vacaciones son el mejor momento para empezar. Si quieres participar en la
+**quinta Competencia Boliviana de Pósters Estadísticos**, estos son los pasos:
+
+## 1. Lee las bases
+
+Revisa las [Normas de Participación](../../../img/docs27/rules27.pdf), la
+[Guía de Elaboración](../../../img/docs27/guia27.pdf) y los
+[Criterios de Evaluación](../../../img/docs27/criterios27.pdf).
+
+## 2. Forma tu equipo
+
+Reúne a **2 a 5 estudiantes** y busca un **tutor**: un profesor, docente, especialista o
+investigador que los acompañe.
+
+## 3. Elige tu categoría
+
+- **Cox**: 9 a 12 años, primaria alta.
+- **Bernoulli**: 13 a 15 años, secundaria baja.
+- **Poisson**: 16 a 18 años, secundaria alta.
+- **Gauss**: universitarios, sin límite de edad.
+
+## 4. Prepara tu póster
+
+Plantea una pregunta de interés, recolecta o analiza datos y comunica tus hallazgos en un
+póster en español (la versión en inglés es opcional), en formato JPG o PDF.
+
+## 5. Envía tu postulación
+
+Completa el [formulario de inscripción](../../../inscripcion.qmd) con los datos del equipo y tu
+póster **hasta el 28 de febrero de 2027**.
+
+El primer lugar de cada categoría representará a Bolivia en la competencia internacional del ISLP.
+
+[Inscríbete ahora](../../../inscripcion.qmd){.btn .btn-terracota role="button"}
