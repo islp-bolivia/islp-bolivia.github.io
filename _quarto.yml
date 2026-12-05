@@ -39,7 +39,11 @@ website:
           - text: "Grupos de Estudio"
             href: grupos-estudio.qmd
       - text: "Comunidad"
-        href: comunidad.qmd
+        menu:
+          - text: "Red de Estadísticos"
+            href: comunidad.qmd
+          - text: "Bolsa de oportunidades"
+            href: oportunidades.qmd
       - text: "Noticias"
         href: actualizaciones/index.qmd
       - text: "Nosotros"

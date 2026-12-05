@@ -1,0 +1,116 @@
+---
+title: "Bolsa de oportunidades"
+subtitle: "Empleos, consultorías, pasantías y becas para estadísticos y analistas de datos"
+date: "2026-12-07"
+date-format: "D [de] MMMM [de] YYYY"
+---
+
+<span class="badge-estado badge-actual">Edición del 7 de diciembre de 2026</span>
+
+Cada lunes reunimos ofertas abiertas en la cooperación internacional, el sector financiero, instituciones públicas y privadas, y el ámbito académico. Priorizamos las que puede postular una persona desde Bolivia. **Verifica siempre los requisitos y la fecha de cierre en el enlace oficial antes de postular.**
+
+Recíbelas también en nuestro [canal de Telegram](https://t.me/islpbo){target="_blank" rel="noopener"}. ¿Conoces una oferta que debería estar aquí? [Compártela con nosotros](mailto:islp.bolivia@gmail.com?subject=Oferta%20para%20la%20Bolsa%20de%20oportunidades).
+
+## En Bolivia
+
+::: {.categorias-grid}
+
+::: {.categoria-card}
+#### Consultoría: Desarrollo de la Taxonomía Sectorial Energética
+
+**PNUD Bolivia** · La Paz · 90 días · Ref. UNDP-BOL-00645
+
+**Para quién:** perfiles de economía, estadística o finanzas sostenibles con experiencia en clasificaciones sectoriales. El perfil exacto está en los términos de referencia.
+
+**Cierre:** 11 de diciembre de 2026
+
+[Ver convocatoria](https://www.ungm.org/Public/Notice/323608){target="_blank" rel="noopener" .btn .btn-terracota .btn-sm role="button"}
+:::
+
+:::
+
+## Cooperación internacional (remoto o regional)
+
+::: {.categorias-grid}
+
+::: {.categoria-card}
+#### Consultor/a en Economía y Financiamiento de la Salud (América Latina y el Caribe)
+
+**UNICEF** · Remoto · 6 meses
+
+**Perfil:** maestría o doctorado en economía de la salud, economía, finanzas o salud pública.
+
+**Requisitos:** 8 años de experiencia o más en costeo, espacio fiscal y análisis financiero en salud. Inglés, español y francés.
+
+**Cierre:** 17 de diciembre de 2026
+
+[Ver convocatoria](https://jobs.unicef.org/jobs/health-economics-and-financing-consultant-latin-america-and-caribbean-surge-support-unicef-global-programme-division-gpd-health-economics-and-financing-hef-coe-nairobi-kenya-6-months-remote-5){target="_blank" rel="noopener" .btn .btn-terracota .btn-sm role="button"}
+:::
+
+::: {.categoria-card}
+#### Especialista en Síntesis de Evidencia
+
+**FAO** · Varias sedes · Consultoría de hasta 11 meses
+
+**Perfil:** posgrado en ciencias sociales, ambientales o afines, con especialización en métodos de investigación.
+
+**Requisitos:** 3 años o más haciendo revisiones sistemáticas o metaanálisis, al menos una publicada en una revista Q1. Inglés fluido.
+
+**Cierre:** 16 de diciembre de 2026
+
+[Ver convocatoria](https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602451){target="_blank" rel="noopener" .btn .btn-terracota .btn-sm role="button"}
+:::
+
+::: {.categoria-card}
+#### Asesor/a Residente en Estadísticas del Sector Real
+
+**FMI** · Accra, Ghana · 1 año, renovable hasta 3
+
+**Perfil:** maestría o doctorado en economía o estadística.
+
+**Requisitos:** 10 años de experiencia o más en metodología y compilación de cuentas nacionales. Inglés excelente.
+
+**Cierre:** 17 de diciembre de 2026
+
+[Ver convocatoria](https://imf.wd5.myworkdayjobs.com/IMF/job/Ghana/Resident-Advisor--Real-Sector-Statistics--AFRITAC-West-2----STARE_26-R10088){target="_blank" rel="noopener" .btn .btn-terracota .btn-sm role="button"}
+:::
+
+:::
+
+## Para estudiantes y recién graduados
+
+::: {.categorias-grid}
+
+::: {.categoria-card}
+#### Pasantía en la Unidad de Servicios de Datos (IA y aprendizaje automático)
+
+**CMNUCC (ONU Cambio Climático)** · Remoto · 4 a 6 meses · No remunerada
+
+**Perfil:** estudiantes de posgrado o del último año de licenciatura (o graduados hace menos de 12 meses) en ciencia de datos, informática o afines.
+
+**Requisitos:** inglés fluido; equipo e internet propios. Abierta a cualquier nacionalidad.
+
+**Cierre:** 20 de diciembre de 2026
+
+[Ver convocatoria](https://unfccc.int/secretariat/employment/recruitment){target="_blank" rel="noopener" .btn .btn-terracota .btn-sm role="button"}
+:::
+
+::: {.categoria-card}
+#### Voluntariado en línea: investigación y mapeo sobre innovación urbana y género
+
+**Voluntarios ONU / PNUD** · En línea · 12 semanas
+
+**Perfil:** sin experiencia mínima; buena investigación documental y síntesis escrita.
+
+**Requisitos:** inglés excelente. Incluye una asignación mensual y un certificado al terminar.
+
+**Cierre:** 18 de diciembre de 2026
+
+[Ver convocatoria](https://app.unv.org/opportunities/1784888021274562){target="_blank" rel="noopener" .btn .btn-terracota .btn-sm role="button"}
+:::
+
+:::
+
+---
+
+*Esta bolsa se arma con búsquedas en portales públicos y es solo informativa: ISLP Bolivia no participa en los procesos de selección. Las condiciones pueden cambiar sin aviso; manda siempre lo que diga la convocatoria oficial.*

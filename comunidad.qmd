@@ -21,7 +21,8 @@ de la competencia, los paneles y los grupos de estudio.
 ### Ofertas laborales
 
 Vacantes de estadística, análisis de datos, encuestas e investigación social, compartidas por
-la propia comunidad o instituciones aliadas.
+la propia comunidad o instituciones aliadas. Cada lunes las reunimos en la
+[Bolsa de oportunidades](oportunidades.qmd).
 :::
 
 ::: {.pillar-card}
