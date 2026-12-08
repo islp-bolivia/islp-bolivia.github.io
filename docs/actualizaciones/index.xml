@@ -10,7 +10,49 @@
 <atom:link href="https://islp-bolivia.github.io/actualizaciones/index.xml" rel="self" type="application/rss+xml"/>
 <description>Iniciativa de Alfabetización Estadística en Bolivia: Competencia de Pósters, Paneles y Grupos de Estudio.</description>
 <generator>quarto-1.10.19</generator>
-<lastBuildDate>Fri, 04 Dec 2026 04:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 04:00:00 GMT</lastBuildDate>
+<item>
+  <title>Cápsulas de estadística: un video para cada nivel</title>
+  <link>https://islp-bolivia.github.io/actualizaciones/posts/2026-12-capsulas-semana-1/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Empezamos una serie de <strong>cápsulas de estadística</strong>: videos cortos pensados para cada nivel de la Competencia Boliviana de Pósters Estadísticos. Cada semana publicaremos nuevos videos en TikTok, Facebook y Telegram.</p>
+<section id="nivel-gauss-universitarios-a-qué-hospital-irías" class="level2">
+<h2 class="anchored" data-anchor-id="nivel-gauss-universitarios-a-qué-hospital-irías">Nivel Gauss (universitarios): ¿a qué hospital irías?</h2>
+<p>Un hospital puede tener más mortalidad en total y, aun así, ser mejor en cada grupo de pacientes. Te explicamos la <strong>paradoja de Simpson</strong> con datos ilustrativos.</p>
+<video controls="" playsinline="" preload="metadata" poster="../../../videos/capsula-gauss-paradoja-simpson.jpg" style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-gauss-paradoja-simpson.mp4" type="video/mp4">
+</video>
+</section>
+<section id="nivel-poisson-y-bernoulli-secundaria-el-gráfico-que-te-engaña" class="level2">
+<h2 class="anchored" data-anchor-id="nivel-poisson-y-bernoulli-secundaria-el-gráfico-que-te-engaña">Nivel Poisson y Bernoulli (secundaria): el gráfico que te engaña</h2>
+<p>Un eje que no empieza en cero puede convertir una diferencia de dos puntos en algo que parece enorme.</p>
+<video controls="" playsinline="" preload="metadata" poster="../../../videos/capsula-poisson-grafico-enganoso.jpg" style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-poisson-grafico-enganoso.mp4" type="video/mp4">
+</video>
+</section>
+<section id="nivel-cox-para-profes-de-primaria-la-primera-encuesta-en-el-aula" class="level2">
+<h2 class="anchored" data-anchor-id="nivel-cox-para-profes-de-primaria-la-primera-encuesta-en-el-aula">Nivel Cox (para profes de primaria): la primera encuesta en el aula</h2>
+<p>Una actividad en cuatro pasos para hacer mañana mismo: una pregunta, rayitas en la pizarra, un gráfico de barras y conclusiones.</p>
+<video controls="" playsinline="" preload="metadata" poster="../../../videos/capsula-cox-primera-encuesta.jpg" style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-cox-primera-encuesta.mp4" type="video/mp4">
+</video>
+<p>¿Te animas a investigar con datos? <strong>Inscribe a tu equipo hasta el 28 de febrero de 2027.</strong></p>
+<p><a href="../../../inscripcion.html" class="btn btn-terracota">Inscríbete ahora</a> <a href="https://www.tiktok.com/@islp.bolivia" class="btn btn-outline-terracota">Síguenos en TikTok</a></p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Videos</category>
+  <category>Alfabetización estadística</category>
+  <guid>https://islp-bolivia.github.io/actualizaciones/posts/2026-12-capsulas-semana-1/</guid>
+  <pubDate>Tue, 08 Dec 2026 04:00:00 GMT</pubDate>
+  <media:content url="https://islp-bolivia.github.io/actualizaciones/posts/2026-12-capsulas-semana-1/imagen.jpg" medium="image" type="image/jpeg"/>
+</item>
 <item>
   <title>5 pasos para inscribir a tu equipo en la Competencia 2026–2027</title>
   <link>https://islp-bolivia.github.io/actualizaciones/posts/2026-12-cinco-pasos-inscripcion/</link>

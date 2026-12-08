@@ -1,0 +1,51 @@
+---
+title: "Cápsulas de estadística: un video para cada nivel"
+description: "Tres videos cortos para universitarios, estudiantes de secundaria y profes de primaria: la paradoja de Simpson, el gráfico que te engaña y la primera encuesta en el aula."
+date: 2026-12-08
+categories: [Videos, Alfabetización estadística]
+image: imagen.jpg
+---
+
+Empezamos una serie de **cápsulas de estadística**: videos cortos pensados para cada nivel de la
+Competencia Boliviana de Pósters Estadísticos. Cada semana publicaremos nuevos videos en TikTok,
+Facebook y Telegram.
+
+## Nivel Gauss (universitarios): ¿a qué hospital irías?
+
+Un hospital puede tener más mortalidad en total y, aun así, ser mejor en cada grupo de pacientes.
+Te explicamos la **paradoja de Simpson** con datos ilustrativos.
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/capsula-gauss-paradoja-simpson.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-gauss-paradoja-simpson.mp4" type="video/mp4">
+</video>
+```
+
+## Nivel Poisson y Bernoulli (secundaria): el gráfico que te engaña
+
+Un eje que no empieza en cero puede convertir una diferencia de dos puntos en algo que parece enorme.
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/capsula-poisson-grafico-enganoso.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-poisson-grafico-enganoso.mp4" type="video/mp4">
+</video>
+```
+
+## Nivel Cox (para profes de primaria): la primera encuesta en el aula
+
+Una actividad en cuatro pasos para hacer mañana mismo: una pregunta, rayitas en la pizarra,
+un gráfico de barras y conclusiones.
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/capsula-cox-primera-encuesta.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-cox-primera-encuesta.mp4" type="video/mp4">
+</video>
+```
+
+¿Te animas a investigar con datos? **Inscribe a tu equipo hasta el 28 de febrero de 2027.**
+
+[Inscríbete ahora](../../../inscripcion.qmd){.btn .btn-terracota role="button"}
+[Síguenos en TikTok](https://www.tiktok.com/@islp.bolivia){.btn .btn-outline-terracota role="button"}
