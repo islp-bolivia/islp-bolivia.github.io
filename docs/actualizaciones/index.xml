@@ -10,7 +10,70 @@
 <atom:link href="https://islp-bolivia.github.io/actualizaciones/index.xml" rel="self" type="application/rss+xml"/>
 <description>Iniciativa de Alfabetización Estadística en Bolivia: Competencia de Pósters, Paneles y Grupos de Estudio.</description>
 <generator>quarto-1.10.19</generator>
-<lastBuildDate>Fri, 11 Dec 2026 04:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 04:00:00 GMT</lastBuildDate>
+<item>
+  <title>Cápsulas de estadística: semana 2</title>
+  <link>https://islp-bolivia.github.io/actualizaciones/posts/2026-12-capsulas-semana-2/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Nueva tanda de <strong>cápsulas de estadística</strong>: un video para cada nivel de la Competencia Boliviana de Pósters Estadísticos y dos para todos los que quieren entender mejor los datos. Los publicamos durante la semana en TikTok, Facebook y Telegram.</p>
+<section id="nivel-gauss-universitarios-el-examen-99-confiable" class="level2">
+<h2 class="anchored" data-anchor-id="nivel-gauss-universitarios-el-examen-99-confiable">Nivel Gauss (universitarios): el examen 99 % confiable</h2>
+<p>Si un examen acierta el 99 % y sale positivo, ¿qué tan probable es estar enfermo? Menos de lo que crees.</p>
+<video controls="" playsinline="" preload="metadata" poster="../../../videos/capsula-gauss-examen-99.jpg" style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-gauss-examen-99.mp4" type="video/mp4">
+</video>
+</section>
+<section id="niveles-poisson-y-bernoulli-secundaria-hagan-la-prueba-en-su-curso" class="level2">
+<h2 class="anchored" data-anchor-id="niveles-poisson-y-bernoulli-secundaria-hagan-la-prueba-en-su-curso">Niveles Poisson y Bernoulli (secundaria): hagan la prueba en su curso</h2>
+<p>En un curso de 40, casi seguro que dos cumplen años el mismo día. Es la paradoja del cumpleaños.</p>
+<video controls="" playsinline="" preload="metadata" poster="../../../videos/capsula-poisson-paradoja-cumpleanos.jpg" style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-poisson-paradoja-cumpleanos.mp4" type="video/mp4">
+</video>
+</section>
+<section id="alfabetización-estadística-tres-preguntas-antes-de-creerle-a-un-número" class="level2">
+<h2 class="anchored" data-anchor-id="alfabetización-estadística-tres-preguntas-antes-de-creerle-a-un-número">Alfabetización estadística: tres preguntas antes de creerle a un número</h2>
+<p>Antes de compartir un titular con porcentajes: ¿cuántos eran antes?, ¿quién lo dice y cómo lo midió?, ¿comparado con qué?</p>
+<video controls="" playsinline="" preload="metadata" poster="../../../videos/capsula-alfabetizacion-tres-preguntas.jpg" style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-alfabetizacion-tres-preguntas.mp4" type="video/mp4">
+</video>
+</section>
+<section id="nivel-cox-para-profes-el-juego-de-los-dos-dados" class="level2">
+<h2 class="anchored" data-anchor-id="nivel-cox-para-profes-el-juego-de-los-dos-dados">Nivel Cox (para profes): el juego de los dos dados</h2>
+<p>Una actividad para enseñar probabilidad en primaria: ¿qué suma sale más con dos dados?</p>
+<video controls="" playsinline="" preload="metadata" poster="../../../videos/capsula-cox-juego-dos-dados.jpg" style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-cox-juego-dos-dados.mp4" type="video/mp4">
+</video>
+</section>
+<section id="estadística-o-ciencia-de-datos" class="level2">
+<h2 class="anchored" data-anchor-id="estadística-o-ciencia-de-datos">¿Estadística o ciencia de datos?</h2>
+<p>Explicar o predecir: una forma sencilla de entender la diferencia, a partir de “las dos culturas” de Leo Breiman (Statistical Science, 2001).</p>
+<video controls="" playsinline="" preload="metadata" poster="../../../videos/capsula-estadistica-vs-ciencia-de-datos.jpg" style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-estadistica-vs-ciencia-de-datos.mp4" type="video/mp4">
+</video>
+</section>
+<section id="saliste-bachiller-y-no-sabes-qué-estudiar" class="level2">
+<h2 class="anchored" data-anchor-id="saliste-bachiller-y-no-sabes-qué-estudiar">¿Saliste bachiller y no sabes qué estudiar?</h2>
+<p>Estadística: qué hace un estadístico, dónde trabaja y dónde estudiar en Bolivia (UMSA en La Paz y Universidad Tomás Frías en Potosí).</p>
+<video controls="" playsinline="" preload="metadata" poster="../../../videos/capsula-que-estudiar-estadistica.jpg" style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-que-estudiar-estadistica.mp4" type="video/mp4">
+</video>
+<p>¿Te animas a investigar con datos? <strong>Inscribe a tu equipo hasta el 28 de febrero de 2027.</strong></p>
+<p><a href="../../../inscripcion.html" class="btn btn-terracota">Inscríbete ahora</a> <a href="https://www.tiktok.com/@islp.bolivia" class="btn btn-outline-terracota">Síguenos en TikTok</a></p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Videos</category>
+  <category>Alfabetización estadística</category>
+  <guid>https://islp-bolivia.github.io/actualizaciones/posts/2026-12-capsulas-semana-2/</guid>
+  <pubDate>Mon, 14 Dec 2026 04:00:00 GMT</pubDate>
+  <media:content url="https://islp-bolivia.github.io/actualizaciones/posts/2026-12-capsulas-semana-2/imagen.jpg" medium="image" type="image/jpeg"/>
+</item>
 <item>
   <title>Guía para docentes asesores: cómo acompañar a un equipo en la Competencia 2026–2027</title>
   <link>https://islp-bolivia.github.io/actualizaciones/posts/2026-12-guia-docentes-asesores/</link>

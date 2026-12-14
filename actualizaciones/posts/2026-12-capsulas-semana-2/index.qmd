@@ -1,0 +1,80 @@
+---
+title: "Cápsulas de estadística: semana 2"
+description: "Seis videos cortos: el examen 99 % confiable, la paradoja del cumpleaños, tres preguntas antes de creerle a un número, el juego de los dados, estadística o ciencia de datos y por qué estudiar Estadística."
+date: 2026-12-14
+categories: [Videos, Alfabetización estadística]
+image: imagen.jpg
+---
+
+Nueva tanda de **cápsulas de estadística**: un video para cada nivel de la Competencia Boliviana de Pósters Estadísticos y dos para todos los que quieren entender mejor los datos. Los publicamos durante la semana en TikTok, Facebook y Telegram.
+
+## Nivel Gauss (universitarios): el examen 99 % confiable
+
+Si un examen acierta el 99 % y sale positivo, ¿qué tan probable es estar enfermo? Menos de lo que crees.
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/capsula-gauss-examen-99.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-gauss-examen-99.mp4" type="video/mp4">
+</video>
+```
+
+## Niveles Poisson y Bernoulli (secundaria): hagan la prueba en su curso
+
+En un curso de 40, casi seguro que dos cumplen años el mismo día. Es la paradoja del cumpleaños.
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/capsula-poisson-paradoja-cumpleanos.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-poisson-paradoja-cumpleanos.mp4" type="video/mp4">
+</video>
+```
+
+## Alfabetización estadística: tres preguntas antes de creerle a un número
+
+Antes de compartir un titular con porcentajes: ¿cuántos eran antes?, ¿quién lo dice y cómo lo midió?, ¿comparado con qué?
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/capsula-alfabetizacion-tres-preguntas.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-alfabetizacion-tres-preguntas.mp4" type="video/mp4">
+</video>
+```
+
+## Nivel Cox (para profes): el juego de los dos dados
+
+Una actividad para enseñar probabilidad en primaria: ¿qué suma sale más con dos dados?
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/capsula-cox-juego-dos-dados.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-cox-juego-dos-dados.mp4" type="video/mp4">
+</video>
+```
+
+## ¿Estadística o ciencia de datos?
+
+Explicar o predecir: una forma sencilla de entender la diferencia, a partir de "las dos culturas" de Leo Breiman (Statistical Science, 2001).
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/capsula-estadistica-vs-ciencia-de-datos.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-estadistica-vs-ciencia-de-datos.mp4" type="video/mp4">
+</video>
+```
+
+## ¿Saliste bachiller y no sabes qué estudiar?
+
+Estadística: qué hace un estadístico, dónde trabaja y dónde estudiar en Bolivia (UMSA en La Paz y Universidad Tomás Frías en Potosí).
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/capsula-que-estudiar-estadistica.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-que-estudiar-estadistica.mp4" type="video/mp4">
+</video>
+```
+
+¿Te animas a investigar con datos? **Inscribe a tu equipo hasta el 28 de febrero de 2027.**
+
+[Inscríbete ahora](../../../inscripcion.qmd){.btn .btn-terracota role="button"}
+[Síguenos en TikTok](https://www.tiktok.com/@islp.bolivia){.btn .btn-outline-terracota role="button"}
