@@ -16,12 +16,50 @@ cuántos ganadores quieras mostrar por edición. Haz clic en "Ver galería" para
 
 #### 4ª · 2024 — 2025
 
+Premiación virtual el 27 de noviembre de 2025, junto a la Fundación Aru y con premios de WWF, la FES y la GIZ. El equipo ganador de Poisson, "Georginas" (Colegio Saint George, Santa Cruz), obtuvo el **3.er lugar en la División Secundaria Superior de la competencia internacional del ISLP 2024–2025** con el póster *¿Menos personas en Bolivia? – Análisis Demográfico*. Es el segundo 3.er lugar internacional consecutivo para Bolivia.
+
 Equipos ganadores:
 
-- **Gauss**: 1.er lugar, equipo "Doble A" (Alba Alejandra Ortiz Alcocer y Adrián Marcelo Requena Oros); 2.° lugar, "Team medio ambiente forever" (Mishel Diana Flores Urrutia y Herlan David Poroma Alanoca); 3.er lugar, "Los Desvelados" (Carol Katerine Canqui Uturunco y Huáscar Diego Cuentas Ramos). Todos de La Paz.
-- **Poisson**: 1.er lugar, equipo "Georginas" (Santa Cruz).
+- **Gauss**: 1.er lugar, "Doble A", *Perros Callejeros en Bolivia* (Alba Alejandra Ortiz Alcocer y Adrián Marcelo Requena Oros); 2.° lugar, "Team medio ambiente forever", *Pérdida de Bosques Primarios en Bolivia* (Mishel Diana Flores Urrutia y Herlan David Poroma Alanoca); 3.er lugar, "Los Desvelados", *Bolivia en el Mapa: Demanda Turística Nacional e Internacional* (Carol Katerine Canqui Uturunco y Huáscar Diego Cuentas Ramos). Todos de La Paz.
+- **Poisson**: 1.er lugar, "Georginas", *¿Menos personas en Bolivia? – Análisis Demográfico* (Colegio Saint George, Santa Cruz).
 
-Pronto publicaremos el afiche y los pósters ganadores de esta edición.
+[Noticia de la premiación](actualizaciones/posts/2025-11-premiacion-competencia-2024-25/index.qmd){.btn .btn-outline-terracota .btn-sm role="button"}
+[Resultados internacionales (ISLP)](https://iase-web.org/islp-poster-competition-2024-2025-prizewinners){.btn .btn-outline-terracota .btn-sm role="button" target="_blank" rel="noopener"}
+
+::: {.gallery-toggle}
+<details>
+<summary>Ver galería de pósters ganadores</summary>
+
+::: {.gallery-grid}
+
+::: {.gallery-item}
+![Póster «¿Menos personas en Bolivia?», 1.er lugar Poisson 2024–2025 y 3.er lugar internacional](img/ganadores/2024/1-poisson.jpg)
+
+**1.er lugar · Poisson · 3.er lugar internacional**<br>*¿Menos personas en Bolivia? – Análisis Demográfico*<br>Equipo "Georginas" (Colegio Saint George, Santa Cruz)
+:::
+
+::: {.gallery-item}
+![Póster «Perros callejeros en Bolivia», 1.er lugar Gauss 2024–2025](img/ganadores/2024/1-gauss.jpg)
+
+**1.er lugar · Gauss**<br>*Perros Callejeros en Bolivia*<br>Alba Alejandra Ortiz Alcocer y Adrián Marcelo Requena Oros
+:::
+
+::: {.gallery-item}
+![Póster «Pérdida de bosques primarios en Bolivia a causa de los incendios», 2.° lugar Gauss 2024–2025](img/ganadores/2024/2-gauss.jpg)
+
+**2.° lugar · Gauss**<br>*Pérdida de Bosques Primarios en Bolivia*<br>Mishel Diana Flores Urrutia y Herlan David Poroma Alanoca
+:::
+
+::: {.gallery-item}
+![Póster «Bolivia en el mapa: una mirada a la demanda turística nacional e internacional», 3.er lugar Gauss 2024–2025](img/ganadores/2024/3-gauss.jpg)
+
+**3.er lugar · Gauss**<br>*Bolivia en el Mapa: Demanda Turística Nacional e Internacional*<br>Carol Katerine Canqui Uturunco y Huáscar Diego Cuentas Ramos
+:::
+
+:::
+
+</details>
+:::
 
 :::
 

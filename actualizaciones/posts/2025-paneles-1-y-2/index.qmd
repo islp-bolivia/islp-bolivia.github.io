@@ -22,5 +22,6 @@ de decisiones informadas desde la educación. El panel se transmitió por Zoom y
 Ya preparamos el **3.er Panel**. ¿Tienes un tema que te gustaría discutir o quieres participar
 como panelista? Escríbenos a [islp.bolivia@gmail.com](mailto:islp.bolivia@gmail.com).
 
+[Ver el panel en YouTube](https://youtu.be/njAUfIjkewQ){.btn .btn-terracota role="button" target="_blank" rel="noopener"}
 [Ver publicación](https://www.facebook.com/share/p/18Q7TaZ8ou/){.btn .btn-outline-terracota role="button"}
 [Todos los paneles](../../../paneles.qmd){.btn .btn-outline-terracota role="button"}
