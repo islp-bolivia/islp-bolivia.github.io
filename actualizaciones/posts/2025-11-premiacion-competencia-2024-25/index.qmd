@@ -1,0 +1,52 @@
+---
+title: "Bolivia vuelve al podio internacional y premiamos a la 4.ª Competencia de Pósters"
+description: "El póster «¿Menos personas en Bolivia?», del Colegio Saint George, ganó el 3.er lugar en la competencia internacional del ISLP 2024–2025. El 27 de noviembre de 2025 premiamos a los equipos ganadores de la edición nacional."
+date: 2025-11-27
+categories: [Competencia, Premiación, Internacional]
+image: imagen.jpg
+---
+
+¡Bolivia otra vez en el podio! El equipo **"Georginas"**, del **Colegio Saint George** de
+Santa Cruz, ganador de la categoría Poisson (secundaria, 16 a 18 años) en la competencia
+nacional, obtuvo el **3.er lugar en la División Secundaria Superior** de la
+**Competencia Internacional de Pósters del ISLP 2024–2025**, con el póster
+***¿Menos personas en Bolivia? – Análisis Demográfico***.
+
+Los resultados se anunciaron en el **65.º Congreso Mundial de Estadística del ISI**, en
+La Haya (Países Bajos), en octubre de 2025. En esta edición internacional participaron
+**22.878 estudiantes de 31 países**. Es el **segundo 3.er lugar internacional consecutivo**
+para Bolivia: en 2023 lo obtuvo el equipo universitario "Los Embriones" (UMSA).
+
+## Ceremonia de premiación
+
+El **jueves 27 de noviembre de 2025** realizamos, junto a la **Fundación Aru**, la ceremonia
+virtual de premiación de la **4.ª Competencia Boliviana de Pósters Estadísticos 2024–2025**,
+por Zoom y con transmisión en vivo por Facebook. Los equipos ganadores compartieron su
+experiencia.
+
+**Categoría Gauss (universitarios)**
+
+1. ***Perros Callejeros en Bolivia***, equipo "Doble A": Alba Alejandra Ortiz Alcocer y
+   Adrián Marcelo Requena Oros (La Paz).
+2. ***Pérdida de Bosques Primarios en Bolivia***, equipo "Team medio ambiente forever":
+   Mishel Diana Flores Urrutia y Herlan David Poroma Alanoca (La Paz).
+3. ***Bolivia en el Mapa: Demanda Turística Nacional e Internacional***, equipo
+   "Los Desvelados": Carol Katerine Canqui Uturunco y Huáscar Diego Cuentas Ramos (La Paz).
+
+**Categoría Poisson (secundaria, 16 a 18 años)**
+
+1. ***¿Menos personas en Bolivia? – Análisis Demográfico***, equipo "Georginas",
+   Colegio Saint George (Santa Cruz). **3.er lugar internacional.**
+
+Agradecemos a la **Fundación Aru**, que organizó la ceremonia y apoyó la entrega de premios, y a
+**WWF**, la **FES** y la **GIZ**, que aportaron premios para los equipos ganadores. Gracias también a
+las y los tutores y a las familias que acompañaron a cada equipo.
+
+## La próxima edición ya está abierta
+
+La **Competencia 2026–2027** recibe inscripciones hasta el **28 de febrero de 2027**. ¡El próximo
+equipo en el podio internacional puede ser el tuyo!
+
+[Inscríbete](../../../inscripcion.qmd){.btn .btn-terracota role="button"}
+[Resultados internacionales (ISLP)](https://iase-web.org/islp-poster-competition-2024-2025-prizewinners){.btn .btn-outline-terracota role="button" target="_blank" rel="noopener"}
+[Ver ediciones pasadas](../../../pasadas.qmd){.btn .btn-outline-terracota role="button"}
