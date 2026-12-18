@@ -26,6 +26,41 @@ Equipos ganadores:
 [Noticia de la premiación](actualizaciones/posts/2025-11-premiacion-competencia-2024-25/index.qmd){.btn .btn-outline-terracota .btn-sm role="button"}
 [Resultados internacionales (ISLP)](https://iase-web.org/islp-poster-competition-2024-2025-prizewinners){.btn .btn-outline-terracota .btn-sm role="button" target="_blank" rel="noopener"}
 
+::: {.gallery-toggle}
+<details>
+<summary>Ver galería de pósters ganadores</summary>
+
+::: {.gallery-grid}
+
+::: {.gallery-item}
+![Póster «¿Menos personas en Bolivia?», 1.er lugar Poisson 2024–2025 y 3.er lugar internacional](img/ganadores/2024/1-poisson.jpg)
+
+**1.er lugar · Poisson · 3.er lugar internacional**<br>*¿Menos personas en Bolivia? – Análisis Demográfico*<br>Equipo "Georginas" (Colegio Saint George, Santa Cruz)
+:::
+
+::: {.gallery-item}
+![Póster «Perros callejeros en Bolivia», 1.er lugar Gauss 2024–2025](img/ganadores/2024/1-gauss.jpg)
+
+**1.er lugar · Gauss**<br>*Perros Callejeros en Bolivia*<br>Alba Alejandra Ortiz Alcocer y Adrián Marcelo Requena Oros
+:::
+
+::: {.gallery-item}
+![Póster «Pérdida de bosques primarios en Bolivia a causa de los incendios», 2.° lugar Gauss 2024–2025](img/ganadores/2024/2-gauss.jpg)
+
+**2.° lugar · Gauss**<br>*Pérdida de Bosques Primarios en Bolivia*<br>Mishel Diana Flores Urrutia y Herlan David Poroma Alanoca
+:::
+
+::: {.gallery-item}
+![Póster «Bolivia en el mapa: una mirada a la demanda turística nacional e internacional», 3.er lugar Gauss 2024–2025](img/ganadores/2024/3-gauss.jpg)
+
+**3.er lugar · Gauss**<br>*Bolivia en el Mapa: Demanda Turística Nacional e Internacional*<br>Carol Katerine Canqui Uturunco y Huáscar Diego Cuentas Ramos
+:::
+
+:::
+
+</details>
+:::
+
 :::
 
 ::: {.edicion-card}
