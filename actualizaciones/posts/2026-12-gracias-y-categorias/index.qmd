@@ -1,0 +1,36 @@
+---
+title: "Gracias a quienes hicieron posible la competencia, y el porqué de los nombres de nuestras categorías"
+description: "Dos cápsulas nuevas: un agradecimiento a todas las instituciones aliadas desde 2018, con invitación a nuevos auspiciadores, y la historia detrás de Cox, Bernoulli, Poisson y Gauss."
+date: 2026-12-23
+categories: [Videos, Competencia]
+image: imagen.jpg
+---
+
+## Gracias, y el espacio sigue abierto
+
+Desde 2018, la Competencia Boliviana de Pósters Estadísticos fue posible gracias al INE, la Fundación Aru, el Banco Mundial, la FAO, UNICEF, la Carrera de Estadística de la UMSA y su Centro de Estudiantes, la Universidad Católica Boliviana, la UPSA, R-Ladies La Paz, WWF, la FES y la GIZ, además de tutoras, tutores y familias. Todo el trabajo de coordinación del ISLP se hace *ad honorem*, en Bolivia y en todos los países.
+
+Para la quinta versión, 2026–2027, buscamos **nuevos aliados**: material educativo, libros, publicaciones, cursos, software o cualquier aporte en pro de la estadística y la ciencia de datos. Las instituciones que se suman apoyan la alfabetización estadística en Bolivia, aparecen con su logo en esta web y reciben mención en la premiación. Escríbenos a **islp.bolivia@gmail.com**.
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/capsula-gracias-aliados.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-gracias-aliados.mp4" type="video/mp4">
+</video>
+```
+
+## ¿Por qué Cox, Bernoulli, Poisson y Gauss?
+
+Cada categoría homenajea a una figura de la estadística. Cox, por Gertrude Cox, pionera del diseño de experimentos. Las otras tres siguen un camino de distribuciones: de dos resultados (Bernoulli), a contar (Poisson), a medir (Gauss).
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/capsula-nombres-categorias.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-nombres-categorias.mp4" type="video/mp4">
+</video>
+```
+
+**Inscripción hasta el 28 de febrero de 2027.**
+
+[Inscríbete ahora](../../../inscripcion.qmd){.btn .btn-terracota role="button"}
+[Ver las categorías](../../../competencia.qmd){.btn .btn-outline-terracota role="button"}
