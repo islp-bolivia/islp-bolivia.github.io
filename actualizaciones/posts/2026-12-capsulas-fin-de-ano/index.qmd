@@ -1,0 +1,47 @@
+---
+title: "Cápsulas de fin de año: carreras, decisiones con datos y Bolivia en el podio"
+description: "Tres videos para cerrar el año: dónde estudiar carreras con datos en Bolivia, por qué decidir con datos y los dos terceros lugares internacionales de Bolivia en la competencia del ISLP."
+date: 2026-12-22
+categories: [Videos, Alfabetización estadística]
+image: imagen.jpg
+---
+
+Cerramos el año con tres **cápsulas de estadística** que se publican en TikTok, Facebook y Telegram entre el 22 y el 27 de diciembre.
+
+## Bolivia en el podio del mundo
+
+Dos terceros lugares internacionales seguidos: "Los Embriones" (UMSA, categoría Gauss) en la edición 2022–2023, anunciado en el Congreso Mundial de Estadística de Ottawa, y "Georginas" (Colegio Saint George, categoría Poisson) en 2024–2025, anunciado en el Congreso Mundial de Estadística de La Haya.
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/capsula-bolivia-en-el-podio.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-bolivia-en-el-podio.mp4" type="video/mp4">
+</video>
+```
+
+## Carreras con datos en Bolivia
+
+Estadística, ciencia de datos e inteligencia de negocios: qué hace cada una y dónde estudiarlas en universidades públicas y privadas del país, entre otras opciones.
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/capsula-carreras-con-datos.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-carreras-con-datos.mp4" type="video/mp4">
+</video>
+```
+
+## Decidir con datos
+
+Por qué las decisiones públicas deben basarse en evidencia, a partir del Informe sobre el Desarrollo Mundial 2021 del Banco Mundial, "Datos para una vida mejor".
+
+```{=html}
+<video controls playsinline preload="metadata" poster="../../../videos/capsula-decidir-con-datos.jpg"
+       style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px;">
+  <source src="../../../videos/capsula-decidir-con-datos.mp4" type="video/mp4">
+</video>
+```
+
+¿Tu equipo será el próximo en el podio? **Inscripción hasta el 28 de febrero de 2027.**
+
+[Inscríbete ahora](../../../inscripcion.qmd){.btn .btn-terracota role="button"}
+[Ediciones anteriores](../../../pasadas.qmd){.btn .btn-outline-terracota role="button"}
